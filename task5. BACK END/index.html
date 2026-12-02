@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">MyLogo</div>
+        <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <h1>HERO SECTION</h1>
+        <p>Main Heading - Centered</p>
+        <a href="#services" class="btn">Get Started</a>
+    </section>
+
+    <!-- ABOUT US -->
+    <section class="about" id="about">
+        <h2 class="section-title">ABOUT US</h2>
+        <div class="about-box">
+            <div class="about-text">
+                <h3>Heading</h3>
+                <p>Description paragraph about our website and company...</p>
+                <a href="#" class="btn small-btn">Read More</a>
+            </div>
+            <div class="about-img">
+                <img src="https://picsum.photos/600/300" alt="About Us">
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR SERVICES -->
+    <section class="services" id="services">
+        <h2 class="section-title">OUR SERVICES</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="https://picsum.photos/100/100?1" alt="Service 1">
+                <h3>Card 1</h3>
+                <p>Description</p>
+                <a href="#" class="btn small-btn">Learn More</a>
+            </div>
+            <div class="card">
+                <img src="https://picsum.photos/100/100?2" alt="Service 2">
+                <h3>Card 2</h3>
+                <p>Description</p>
+                <a href="#" class="btn small-btn">Learn More</a>
+            </div>
+            <div class="card">
+                <img src="https://picsum.photos/100/100?3" alt="Service 3">
+                <h3>Card 3</h3>
+                <p>Description</p>
+                <a href="#" class="btn small-btn">Learn More</a>
+            </div>
+        </div>
+        <p class="note">40px margin between cards</p>
+    </section>
+
+    <!-- CONTACT US -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">CONTACT US</h2>
+        <form class="contact-form">
+            <label>Full Name</label>
+            <input type="text" placeholder="Full Name" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Email" required>
+
+            <label>Phone</label>
+            <input type="tel" placeholder="Phone" required>
+
+            <label>Subject</label>
+            <input type="text" placeholder="Subject" required>
+
+            <label>Message</label>
+            <textarea rows="4" placeholder="Message"></textarea>
+
+            <button type="submit" class="btn submit-btn">Submit</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h3>FOOTER</h3>
+        <p>Copyright © 2026 | Social Media Links</p>
+        <div class="social">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+
+</body>
+</html>
